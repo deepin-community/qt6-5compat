@@ -1,18 +1,6 @@
-qtextcodec-avoid-read-past-buffer-in-codecforname.patch
-CVE-2026-101201_qbinaryjson-prevent-oob-read-frombinarydata.patch
-CVE-2026-101201_qbinaryjson-compare-in-size-t.patch
-CVE-2026-97845_qxmlsimplereader-extract-unwind-parse-stack.patch
-CVE-2026-100140_sax-use-ranged-for-loops.patch
-CVE-2026-100140_sax-port-internal-implementation-to-qsizetype.patch
-CVE-2026-100140_sax-avoid-integer-truncation-line-column.patch
-CVE-2026-100140_qxmlattributes-limit-int-max-attributes.patch
-CVE-2026-103645_qtextcodec-fix-icu-overflow-infinite-loop.patch
-CVE-2026-107472_qtextcodec-fix-tscii-oob-read.patch
-CVE-2026-107590_qtextcodec-fix-iconv-oob-write.patch
-CVE-2026-107479_qtextcodec-check-int-max-input.patch
-# CVE-2026-105925 QXmlSimpleReader: add tests that show unconstrained entity expansion
+# CVE-2026-105925 QXmlSimpleReader entity expansion limits (backport from qt/qt5compat dev)
+# rebased for Qt 6.12.0
 CVE-2026-105925_qxmlsimplereader-add-tests-that-show-unconstrained-entity-ex.patch
-# CVE-2026-105925 QXmlSimpleReader: limit entity expansion size at expansion time
 CVE-2026-105925_qxmlsimplereader-limit-entity-expansion-size-at-expansion-ti.patch
-# CVE-2026-105925 QXmlSimpleReader: add a property to control entity expansion limit
+CVE-2026-105925_qxmlsimplereader-add-parameter-entity-length-checks.patch
 CVE-2026-105925_qxmlsimplereader-add-a-property-to-control-entity-expansion.patch
